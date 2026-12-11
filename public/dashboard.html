@@ -11,6 +11,7 @@
     <a href="dashboard.html" class="brand">Bench App</a>
     <nav class="topnav">
       <a href="dashboard.html" aria-current="page">Dashboard</a>
+      <span id="accountArea" class="account"></span>
     </nav>
   </header>
 
@@ -20,6 +21,7 @@
       <p id="monthLabel" class="muted"></p>
     </div>
 
+    <div id="welcomeBanner" class="alert alert-success" hidden></div>
     <div id="loadError" class="alert alert-error" role="alert" hidden></div>
 
     <section class="cards" aria-label="Summary">
@@ -63,6 +65,7 @@
     </div>
   </main>
 
+  <script src="account.js"></script>
   <script src="dashboard.js"></script>
 </body>
 </html>
