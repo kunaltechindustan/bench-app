@@ -1,4 +1,5 @@
 import { Router, Request, Response } from 'express';
+import { requireAuth } from '../lib/session';
 
 const router = Router();
 
@@ -26,7 +27,7 @@ const sample = {
 };
 
 // GET /api/dashboard
-router.get('/', (_req: Request, res: Response) => {
+router.get('/', requireAuth, (_req: Request, res: Response) => {
   res.json(sample);
 });
 
