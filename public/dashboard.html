@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Bench App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="dashboard.html" class="brand">Bench App</a>
+    <nav class="topnav">
+      <a href="dashboard.html" aria-current="page">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="page-head">
+      <h1>Dashboard</h1>
+      <p id="monthLabel" class="muted"></p>
+    </div>
+
+    <div id="loadError" class="alert alert-error" role="alert" hidden></div>
+
+    <section class="cards" aria-label="Summary">
+      <article class="card">
+        <h2>Spent this month</h2>
+        <p id="spent" class="metric">–</p>
+      </article>
+      <article class="card">
+        <h2>Budget left</h2>
+        <p id="budgetLeft" class="metric">–</p>
+        <div class="progress" aria-hidden="true"><div id="budgetBar" class="progress-bar"></div></div>
+        <p id="budgetNote" class="muted small"></p>
+      </article>
+      <article class="card">
+        <h2>Transactions</h2>
+        <p id="txCount" class="metric">–</p>
+      </article>
+      <article class="card">
+        <h2>Top category</h2>
+        <p id="topCategory" class="metric">–</p>
+      </article>
+    </section>
+
+    <div class="grid-2">
+      <section class="panel">
+        <h2>Spending by category</h2>
+        <ul id="categoryList" class="bars"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Recent transactions</h2>
+        <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr><th>Date</th><th>Description</th><th>Category</th><th class="num">Amount</th></tr>
+          </thead>
+          <tbody id="recentBody"></tbody>
+        </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
