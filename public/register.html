@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create account - Bench App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="dashboard.html" class="brand">Bench App</a>
+    <nav class="topnav">
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="auth-card">
+    <h1>Create your account</h1>
+    <p class="intro muted">Start tracking your spending in a minute.</p>
+
+    <div id="formError" class="alert alert-error" role="alert" hidden></div>
+    <div id="formSuccess" class="alert alert-success" role="status" hidden></div>
+
+    <form id="registerForm" novalidate>
+      <div class="field">
+        <label for="fullName">Full name</label>
+        <input type="text" id="fullName" name="full_name" autocomplete="name" required />
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="new-password" required />
+        <p class="hint">At least 8 characters, with an uppercase letter and a number.</p>
+      </div>
+
+      <div class="field">
+        <label for="confirmPassword">Confirm password</label>
+        <input type="password" id="confirmPassword" name="confirm_password" autocomplete="new-password" />
+      </div>
+
+      <button type="submit" id="registerBtn" class="btn">Create account</button>
+    </form>
+
+    <p class="auth-foot muted">Already have an account? Sign in is coming soon.</p>
+  </main>
+
+  <script src="register.js"></script>
+</body>
+</html>

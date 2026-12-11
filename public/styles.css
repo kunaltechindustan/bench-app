@@ -85,6 +85,47 @@ h1 { font-size: 1.6rem; }
 .table th { color: var(--muted); font-weight: 600; }
 .table .num { text-align: right; }
 
+.account { color: var(--muted); font-weight: 500; }
+
+.auth-card {
+  max-width: 440px;
+  margin: 2.5rem auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.75rem;
+}
+
+.auth-card h1 { margin-bottom: 0.25rem; }
+.auth-card .intro { margin-bottom: 1.25rem; }
+
+.field { margin-bottom: 1rem; }
+.field label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.3rem; }
+.field input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+.field .hint { font-size: 0.82rem; color: var(--muted); margin-top: 0.25rem; }
+
+.btn {
+  width: 100%;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover { background: var(--primary-dark); }
+.btn:disabled { background: #9ca3af; cursor: not-allowed; }
+
+.auth-foot { margin-top: 1rem; text-align: center; font-size: 0.92rem; }
+
 @media (max-width: 760px) {
   .grid-2 { grid-template-columns: minmax(0, 1fr); }
   .page { padding: 1rem; }
